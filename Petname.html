@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Name Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+    <header class="header">
+        <div class="title-container">
+            <h1>Pet Name Generator!</h1>
+            <img src="pet_icon.jpg" alt="Pet Icon" class="pet_icon">
+        </div>
+        <hr>
+    </header>
+
+    <section class ="section">
+        <label for="length">Name Length:</label>
+        <select id="length">
+            <option value=""selected disabled>Select</option>
+            <option value="1">One word</option>
+            <option value="2">Two words</option>
+            <option value="3">Three words</option>
+        </select>
+        <small class="note">*Honorifics don’t count towards total name length.*</small>
+    </section>
+
+    <section class ="section">
+    <label for="style">Style:</label>
+        <select id="style">
+            <option value="" selected disabled>Select</option>
+            <option value="cute">Cute</option>
+            <option value="classy">Classy</option>
+            <option value="funny">Funny</option>
+        </select>
+    </section>
+
+    <section class="section">
+        <p>Attach Honorific?</p>
+        <div class="btn-row">
+            <button class="honorBtn" data-choice="yes">Yes</button>
+            <button class="honorBtn" data-choice="no">No</button>
+        </div>
+
+        <p>Gender</p>
+        <div class="btn-row">
+            <button class="genderBtn" data-gender="female">F</button>
+            <button class="genderBtn" data-gender="male">M</button>
+            <button class="genderBtn" data-gender="neutral">Neutral</button>
+        </div>
+    </section>
+    
+    <button id="clearBtn">Clear 🧽</button>
+    <button id="generateBtn">Generate Name 🐾 </button>
+
+    <section class="section">
+        <h2 id="result"><span id="resultText">Your Pet Name Will Appear Here!</span></h2>
+    </section>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

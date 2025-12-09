@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    font-family: 'palantino','urw-palladio-l', serif;
+    font-size: large;
+    line-height: 1.6;
+    color: #333;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+body:before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('petbackground.jpg');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.30;
+    z-index: -1;
+
+}
+
+.container {
+    background: rgba(255, 255, 255, .85);
+    width: 80%;
+    max-width: 700px;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 50px;
+    text-align: left;
+    position: relative;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin-top: 60px;
+    margin-bottom: 25px;
+    gap: 20px;
+}
+
+.title-container{
+    display: flex;
+    align-items: center;
+    gap: 15px
+}
+
+.header h1{
+   color: #2f2217;
+   z-index: 1;
+   font-size: 26px;
+   padding: 8px 20px;
+   border-bottom: 2px solid #a84d4d;
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background-color: #a84d4d;
+    margin: 15px 0;
+}
+
+
+.pet_icon {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.section{
+    margin-bottom: 30px;
+    padding: 15px;
+    background-color: rgb(244, 230, 230);
+    border-radius: 8px;
+    color:#2f2217;
+    font-weight: bold;
+    font-family: 'palantino','urw-palladio-l', serif;
+}
+
+.section h2 {
+    color: #2f2217;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 6px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #4a2f2f
+}
+
+.note {
+    font-size: 0.85rem;
+    color: #523e2b;
+    display: block;
+    margin-top: 5px;
+}
+
+select {
+    padding: 6px;
+    margin-top: 5px;
+    width: 60%;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+    background-color: #fff9f9;
+    font-size: 16px;
+    font-weight: normal;
+    color:#2f2217;
+    font-family: 'palantino','urw-palladio-l', serif;
+}
+
+button {
+    font-size: medium;
+    padding: 8px 12px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 6px;
+    border: 1px solid #2f2217;
+    background-color: #f3f3f3;
+    transition: 0.25s;
+    font-weight: normal;
+    font-family: 'palantino','urw-palladio-l', serif;
+}
+
+button:hover {
+    background-color: #fbf1e1;
+}
+
+button.selected {
+    background-color: #f4e2bd; /* highlight color */
+    border: 2px solid #b56e45; /* stronger border */
+}
+
+#generateBtn {
+    background-color: #eebdbd;
+    color: #3d2323;
+    border: none;
+    font-size: large;
+    margin-bottom: 25px;
+}
+
+#generateBtn:hover{
+    background-color:#feada8;
+}
+
+#clearBtn {
+    background-color: #c7e4f8; /* lighter gray */
+    color: #2f2217;
+    border: none;
+    font-size: medium;
+    padding: 8px 12px;
+    margin-left: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#clearBtn:hover {
+    background-color: #83cdff;
+}
+
+
+.btn-row {
+    margin: 15px;
+}
+
+#result {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 20px;
+    color: #2f2217;
+    text-align: center;
+    padding: 10px 0;
+}
